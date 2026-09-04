@@ -1,0 +1,109 @@
+{
+ "hero": {
+  "file": "hero.webp",
+  "size": [
+   900,
+   1200
+  ]
+ },
+ "front0": {
+  "file": "front0.webp",
+  "size": [
+   900,
+   1200
+  ]
+ },
+ "gallery": [
+  {
+   "file": "g02.webp",
+   "size": [
+    1080,
+    1080
+   ]
+  },
+  {
+   "file": "g04.webp",
+   "size": [
+    1080,
+    810
+   ]
+  },
+  {
+   "file": "g05.webp",
+   "size": [
+    1100,
+    954
+   ]
+  },
+  {
+   "file": "g06.webp",
+   "size": [
+    900,
+    1200
+   ]
+  },
+  {
+   "file": "g07.webp",
+   "size": [
+    675,
+    1200
+   ]
+  },
+  {
+   "file": "g08.webp",
+   "size": [
+    900,
+    1200
+   ]
+  },
+  {
+   "file": "g10.webp",
+   "size": [
+    900,
+    1200
+   ]
+  },
+  {
+   "file": "g11.webp",
+   "size": [
+    900,
+    1200
+   ]
+  },
+  {
+   "file": "g12.webp",
+   "size": [
+    900,
+    1200
+   ]
+  },
+  {
+   "file": "g13.webp",
+   "size": [
+    675,
+    1200
+   ]
+  },
+  {
+   "file": "g14.webp",
+   "size": [
+    900,
+    1200
+   ]
+  },
+  {
+   "file": "g15.webp",
+   "size": [
+    554,
+    1200
+   ]
+  }
+ ],
+ "heroAlias": {
+  "file": "g09.webp",
+  "size": [
+   900,
+   1200
+  ]
+ }
+}
