@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سحابة ورود للهدايا | Rose Cloud — بوتيك الزهور والهدايا الفاخرة في تبوك</title>
+    
+    <!-- Google Fonts: Amiri & Readex Pro for Royal Luxury Arabic Typography + IBM Plex Sans Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Luxury Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        velvet: '#1F1216',
+                        velvetLight: '#2E1B21',
+                        blush: '#FAF6F4',
+                        blushDark: '#F1E8E4',
+                        gold: '#C5A059',
+                        goldLight: '#DFC183',
+                        goldDark: '#9E7B38',
+                        charcoal: '#3A2E32',
+                        ivory: '#FFFFFF'
+                    },
+                    fontFamily: {
+                        serifAr: ['"Amiri"', 'serif'],
+                        display: ['"Readex Pro"', 'sans-serif'],
+                        sans: ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 50px -12px rgba(31, 18, 22, 0.12)',
+                        'gold-glow': '0 10px 30px -5px rgba(197, 160, 89, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Luxury Styles & Remotion-inspired Keyframes */
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #FAF6F4;
+            color: #3A2E32;
+            overflow-x: hidden;
+        }
+
+        h1, h2, .font-royal {
+            font-family: 'Amiri', serif;
+        }
+
+        .font-heading {
+            font-family: 'Readex Pro', sans-serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF6F4;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 99px;
+        }
+
+        /* Remotion-Inspired Scroll Reveal & Golden Hairline Animation */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(32px) scale(0.98);
+            transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-up.is-visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .gold-hairline {
+            width: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #C5A059, transparent);
+            transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .gold-hairline.is-visible {
+            width: 100%;
+        }
+
+        /* 3D Tilt Card Effect */
+        .tilt-card {
+            transform-style: preserve-3d;
+            transition: transform 0.25s ease-out, box-shadow 0.35s ease;
+            will-change: transform;
+        }
+        .tilt-card:hover {
+            box-shadow: 0 25px 50px -12px rgba(31, 18, 22, 0.18);
+        }
+
+        /* Subtle Shimmer Sweep on Luxury Buttons */
+        .btn-shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+            transform: skewX(-25deg);
+            transition: right 0.7s ease;
+        }
+        .btn-shimmer:hover::after {
+            right: 140%;
+        }
+
+        /* Floating gentle pulse */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float-slow {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+
+        /* Glassmorphism */
+        .glass-nav {
+            background: rgba(31, 18, 22, 0.88);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-velvet">
+
+    <!-- Top Announcement Bar (Authentic TikTok/Instagram Promo) -->
+    <div class="bg-velvet text-blush text-xs sm:text-sm py-2.5 px-4 border-b border-gold/25 relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-center sm:text-right">
+            <div class="flex items-center justify-center sm:justify-start gap-2 w-full sm:w-auto">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-gold/20 text-goldLight font-medium text-xs border border-gold/30">
+                    <i class="fa-solid fa-sparkles text-[10px]"></i> عرض نهاية الأسبوع
+                </span>
+                <span class="font-medium tracking-wide">توصيل مجاني داخل أحياء تبوك يومي الجمعة والسبت على جميع الباقات!</span>
+            </div>
+            <div class="hidden md:flex items-center gap-4 text-xs text-blush/80">
+                <span><i class="fa-solid fa-location-dot text-gold ml-1"></i> تبوك - حي العليا، طريق الملك سعود</span>
+                <span class="text-gold/40">|</span>
+                <span><i class="fa-regular fa-clock text-gold ml-1"></i> يومياً 4:00 م – 12:00 ص</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphic Arabic Navigation Bar -->
+    <header class="sticky top-0 z-40 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Brand Logo -->
+                <a href="#hero" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-gold via-goldLight to-goldDark p-[1.5px] shadow-gold-glow transition-transform duration-300 group-hover:scale-105">
+                        <div class="w-full h-full bg-velvet rounded-[14px] flex items-center justify-center">
+                            <!-- Custom Luxury Rose Cloud SVG Emblem -->
+                            <svg class="w-6 h-6 text-gold" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 5C12.5 5 10 7.8 10 11C10 14.5 13.5 17 16 19C18.5 17 22 14.5 22 11C22 7.8 19.5 5 16 5Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M16 19V27M16 23C13.5 23 11.5 21.5 11 19.5M16 25C18.5 25 20.5 23.5 21 21.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+                                <path d="M7 16.5C5.2 16.5 4 17.8 4 19.5C4 21.2 5.3 22.5 7 22.5H25C26.7 22.5 28 21.2 28 19.5C28 17.8 26.8 16.5 25 16.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="block font-royal text-2xl font-bold text-ivory tracking-wide leading-none">سحابة ورود</span>
+                        <span class="block text-[11px] uppercase tracking-[0.22em] text-goldLight font-medium mt-1">ROSE CLOUD • TABUK</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-blush/90">
+                    <a href="#hero" class="hover:text-gold transition-colors py-2">الرئيسية</a>
+                    <a href="#collections" class="hover:text-gold transition-colors py-2">التشكيلات الفاخرة</a>
+                    <a href="#custom-builder" class="hover:text-gold transition-colors py-2 flex items-center gap-1.5">
+                        <span>صمّم هديتك</span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-gold animate-ping"></span>
+                    </a>
+                    <a href="#occasions" class="hover:text-gold transition-colors py-2">المناسبات</a>
+                    <a href="#reviews" class="hover:text-gold transition-colors py-2">آراء عملائنا</a>
+                    <a href="#footer" class="hover:text-gold transition-colors py-2">تواصل معنا</a>
+                </nav>
+
+                <!-- Action Buttons (WhatsApp Quick + Cart Drawer Trigger + Mobile Menu) -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/966503604442" target="_blank" rel="noopener noreferrer" 
+                       class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-gold/40 text-goldLight hover:bg-gold hover:text-velvet text-xs font-semibold transition-all duration-300">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>استشارة فورية</span>
+                    </a>
+
+                    <!-- Cart Button -->
+                    <button onclick="toggleCart(true)" aria-label="سلة الهدايا"
+                            class="relative inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-gold text-velvet hover:bg-goldLight font-semibold text-sm shadow-gold-glow transition-all duration-300 cursor-pointer">
+                        <i class="fa-solid fa-bag-shopping text-base"></i>
+                        <span class="hidden sm:inline">سلة الهدايا</span>
+                        <span id="cart-badge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-bold rounded-full bg-velvet text-goldLight">
+                            0
+                        </span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileMenu()" aria-label="القائمة"
+                            class="lg:hidden p-2.5 rounded-xl text-blush hover:text-gold border border-white/10">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-velvet border-t border-gold/20 px-4 pt-3 pb-6 space-y-2">
+            <a href="#hero" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-blush hover:bg-velvetLight hover:text-gold font-medium">الرئيسية</a>
+            <a href="#collections" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-blush hover:bg-velvetLight hover:text-gold font-medium">التشكيلات الفاخرة</a>
+            <a href="#custom-builder" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-goldLight bg-velvetLight/60 font-medium">✨ صمّم باقتك الفاخرة</a>
+            <a href="#occasions" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-blush hover:bg-velvetLight hover:text-gold font-medium">تنسيقات المناسبات</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-blush hover:bg-velvetLight hover:text-gold font-medium">تقييمات قوقل ماب (4.8 ★)</a>
+            <a href="#footer" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-blush hover:bg-velvetLight hover:text-gold font-medium">موقع البوتيك والتواصل</a>
+        </div>
+    </header>
+
+    <!-- 1. CINEMATIC HERO SECTION WITH LIVE REMOTION-INSPIRED BOKEH & PETAL CANVAS -->
+    <section id="hero" class="relative min-h-[88vh] flex items-center bg-velvet overflow-hidden">
+        <!-- Background Luxury Floral Image with Rich Velvet Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=1920&q=85" 
+                 alt="تنسيق زهور فاخر من سحابة ورود تبوك"
+                 onerror="this.style.display='none'"
+                 class="w-full h-full object-cover object-center opacity-35 scale-105 transition-transform duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-l from-velvet via-velvet/90 to-velvet/65"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-velvet via-transparent to-velvet/50"></div>
+        </div>
+
+        <!-- Live 60FPS HTML5 Canvas: Floating Rose Petals & Golden Light Bokeh -->
+        <canvas id="hero-particles-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-10"></canvas>
+
+        <!-- Hero Content -->
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Right Text Column -->
+                <div class="lg:col-span-7 text-right space-y-7">
+                    <!-- Trust & Location Pill -->
+                    <div class="inline-flex flex-wrap items-center gap-2.5 px-4 py-2 rounded-full bg-white/5 border border-gold/35 backdrop-blur-md">
+                        <span class="flex items-center gap-1 text-gold font-bold text-sm">
+                            <i class="fa-solid fa-star"></i> 4.8
+                        </span>
+                        <span class="text-xs text-blush/90">أكثر من 224 تقييم موثق في تبوك</span>
+                        <span class="text-gold/40">•</span>
+                        <span class="text-xs text-goldLight font-medium">حي العليا</span>
+                    </div>
+
+                    <h1 class="font-royal text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] font-bold text-ivory leading-[1.22]">
+                        سحابة ورود.. <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-l from-goldLight via-gold to-goldLight">
+                            حيث تتحول المشاعر إلى تحفة فنية في تبوك
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-blush/85 max-w-2xl leading-relaxed font-light">
+                        ننسّق لك أرقى باقات الجوري الهولندي الطبيعي، الفازات الزجاجية الفاخرة، وبوكسات الهدايا المصممة بعناية لتخلّد أجمل لحظاتك في كل أحياء تبوك مع توصيل سريع ومبرّد.
+                    </p>
+
+                    <!-- Dual Luxury CTAs -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#collections" 
+                           class="btn-shimmer inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-l from-gold to-goldLight text-velvet font-heading font-semibold text-base shadow-gold-glow hover:scale-[1.02] transition-all duration-300">
+                            <span>استكشف التشكيلات</span>
+                            <i class="fa-solid fa-arrow-left text-sm"></i>
+                        </a>
+                        <a href="#custom-builder" 
+                           class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white/5 hover:bg-white/10 text-ivory border border-gold/45 backdrop-blur-md font-heading font-medium text-base transition-all duration-300">
+                            <i class="fa-solid fa-wand-magic-sparkles text-gold"></i>
+                            <span>صمّم باقتك الآن</span>
+                        </a>
+                    </div>
+
+                    <!-- Signature Metrics Row -->
+                    <div class="grid grid-cols-3 gap-4 sm:gap-8 pt-8 border-t border-gold/20 max-w-xl">
+                        <div>
+                            <div class="font-royal text-2xl sm:text-3xl font-bold text-goldLight">+224</div>
+                            <div class="text-xs text-blush/75 mt-1">تقييم 5 نجوم في قوقل</div>
+                        </div>
+                        <div>
+                            <div class="font-royal text-2xl sm:text-3xl font-bold text-goldLight">ورد طبيعي</div>
+                            <div class="text-xs text-blush/75 mt-1">قطف يومي عالي النضارة</div>
+                        </div>
+                        <div>
+                            <div class="font-royal text-2xl sm:text-3xl font-bold text-goldLight">توصيل سريع</div>
+                            <div class="text-xs text-blush/75 mt-1">جميع أحياء تبوك يومياً</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Featured Atelier Showcase Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md animate-float-slow">
+                        <!-- Decorative Gold Frame -->
+                        <div class="absolute -inset-3 rounded-[32px] border border-gold/30 rotate-2 pointer-events-none"></div>
+                        <div class="relative rounded-[28px] overflow-hidden bg-velvetLight border border-gold/40 shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=900&q=85" 
+                                 alt="باقة سحابة المخمل الملكية"
+                                 onerror="this.src='https://placehold.co/600x750/2E1B21/C5A059?text=Rose+Cloud+Atelier'"
+                                 class="w-full h-[430px] sm:h-[480px] object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-velvet via-velvet/20 to-transparent"></div>
+                            
+                            <!-- Floating Product Badge inside Hero Frame -->
+                            <div class="absolute bottom-5 inset-x-5 p-5 rounded-2xl bg-velvet/85 backdrop-blur-md border border-gold/35 flex items-center justify-between gap-4">
+                                <div>
+                                    <span class="text-[11px] text-goldLight font-semibold tracking-wider uppercase">الأكثر طلباً في تبوك</span>
+                                    <h3 class="font-royal text-xl font-bold text-ivory mt-0.5">باقة سحابة المخمل الملكية</h3>
+                                    <p class="text-xs text-blush/75 mt-0.5">35 جوري أحمر هولندي + تغليف مخملي فاخر</p>
+                                </div>
+                                <div class="text-left shrink-0">
+                                    <span class="block font-heading text-lg font-bold text-goldLight">295 ر.س</span>
+                                    <button onclick="quickAddHeroItem()" 
+                                            class="mt-1.5 px-3.5 py-1.5 rounded-full bg-gold text-velvet text-xs font-bold hover:bg-goldLight transition-colors cursor-pointer">
+                                        + أضف للسلة
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. CURATED COLLECTIONS FILTERABLE GRID -->
+    <section id="collections" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal-up">
+            <span class="inline-block text-xs font-bold tracking-[0.2em] text-goldDark uppercase mb-3">تشكيلات سحابة ورود المختارة</span>
+            <h2 class="font-royal text-3xl sm:text-5xl font-bold text-velvet">إبداعات زهرية تليق بذائقتك الرفيعة</h2>
+            <div class="gold-hairline my-5 mx-auto max-w-xs"></div>
+            <p class="text-charcoal/80 text-sm sm:text-base leading-relaxed">
+                كل تنسيق يُصنع يدوياً داخل بوتيكنا في حي العليا بتبوك باستخدام أجود أنواع الورود المستوردة، مع بطاقة إهداء فاخرة مجانية مع كل طلب.
+            </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12 reveal-up" id="category-filters">
+            <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-velvet text-goldLight shadow-md cursor-pointer">
+                الكل (8)
+            </button>
+            <button data-filter="bouquets" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white text-charcoal border border-gold/25 hover:border-gold cursor-pointer">
+                باقات الجوري الفاخرة
+            </button>
+            <button data-filter="vases" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white text-charcoal border border-gold/25 hover:border-gold cursor-pointer">
+                فازات زجاجية
+            </button>
+            <button data-filter="boxes" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white text-charcoal border border-gold/25 hover:border-gold cursor-pointer">
+                بوكسات الهدايا والمناسبات
+            </button>
+            <button data-filter="events" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white text-charcoal border border-gold/25 hover:border-gold cursor-pointer">
+                تنسيقات التخرج والزواج
+            </button>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+            <!-- Dynamically populated by JavaScript for crisp interactivity -->
+        </div>
+    </section>
+
+    <!-- 3. INTERACTIVE CUSTOM BOUQUET & GIFT CONFIGURATOR ("صمّم باقتك الفاخرة") -->
+    <section id="custom-builder" class="py-20 lg:py-28 bg-velvet text-blush relative overflow-hidden">
+        <!-- Subtle Radial Glow -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-gold/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gold/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal-up">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/15 border border-gold/30 text-goldLight text-xs font-semibold mb-3">
+                    <i class="fa-solid fa-sparkles"></i> تجربة تصميم تفاعلية حصرية
+                </span>
+                <h2 class="font-royal text-3xl sm:text-5xl font-bold text-ivory">صمّم باقتك الفاخرة على ذوقك</h2>
+                <p class="text-blush/80 text-sm sm:text-base mt-3">
+                    اختر لون الجوري، نوع التغليف أو الفازة، وأضف لمستك الخاصة من الشوكولاتة البلجيكية أو العطور الفاخرة وشاهد السعر الفوري.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Configurator Controls (7 Columns) -->
+                <div class="lg:col-span-7 bg-velvetLight/90 border border-gold/25 rounded-3xl p-6 sm:p-8 space-y-8 shadow-2xl">
+                    
+                    <!-- Step 1: Rose Color & Quantity -->
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="font-heading text-lg font-semibold text-ivory flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-full bg-gold text-velvet text-xs font-bold flex items-center justify-center">1</span>
+                                اختر لون الجوري وعدد الوردات
+                            </h3>
+                            <span id="builder-rose-label" class="text-xs text-goldLight font-medium">جوري أحمر ملكي</span>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5" id="rose-color-options">
+                            <button type="button" data-color="جوري أحمر ملكي" data-hex="#9B1B30" data-img="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=800&q=85"
+                                    class="rose-color-btn active flex items-center gap-2.5 p-3 rounded-2xl border-2 border-gold bg-velvet text-right cursor-pointer transition-all">
+                                <span class="w-6 h-6 rounded-full bg-[#9B1B30] border border-white/30 shrink-0"></span>
+                                <span class="text-xs font-medium text-ivory">أحمر ملكي</span>
+                            </button>
+                            <button type="button" data-color="جوري وردي ناعم" data-hex="#E8A5B8" data-img="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=85"
+                                    class="rose-color-btn flex items-center gap-2.5 p-3 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 text-right cursor-pointer transition-all">
+                                <span class="w-6 h-6 rounded-full bg-[#E8A5B8] border border-white/30 shrink-0"></span>
+                                <span class="text-xs font-medium text-blush">وردي ناعم</span>
+                            </button>
+                            <button type="button" data-color="جوري أبيض نقي" data-hex="#F8F5F0" data-img="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=85"
+                                    class="rose-color-btn flex items-center gap-2.5 p-3 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 text-right cursor-pointer transition-all">
+                                <span class="w-6 h-6 rounded-full bg-[#F8F5F0] border border-charcoal/20 shrink-0"></span>
+                                <span class="text-xs font-medium text-blush">أبيض نقي</span>
+                            </button>
+                            <button type="button" data-color="ميكس سحابة الباستيل" data-hex="#D9A79C" data-img="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?auto=format&fit=crop&w=800&q=85"
+                                    class="rose-color-btn flex items-center gap-2.5 p-3 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 text-right cursor-pointer transition-all">
+                                <span class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#E8A5B8] via-[#F8F5F0] to-[#C5A059] border border-white/30 shrink-0"></span>
+                                <span class="text-xs font-medium text-blush">ميكس باستيل</span>
+                            </button>
+                        </div>
+
+                        <!-- Stem Count Selector -->
+                        <div class="grid grid-cols-3 gap-3" id="stem-count-options">
+                            <button type="button" data-stems="15 وردة" data-price="145"
+                                    class="stem-btn active p-3.5 rounded-2xl border-2 border-gold bg-velvet text-center cursor-pointer transition-all">
+                                <div class="font-heading font-bold text-ivory text-sm">15 وردة</div>
+                                <div class="text-xs text-goldLight mt-0.5">145 ر.س</div>
+                            </button>
+                            <button type="button" data-stems="25 وردة" data-price="215"
+                                    class="stem-btn p-3.5 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 text-center cursor-pointer transition-all">
+                                <div class="font-heading font-bold text-ivory text-sm">25 وردة</div>
+                                <div class="text-xs text-goldLight mt-0.5">215 ر.س</div>
+                            </button>
+                            <button type="button" data-stems="50 وردة ملكية" data-price="390"
+                                    class="stem-btn p-3.5 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 text-center cursor-pointer transition-all">
+                                <div class="font-heading font-bold text-ivory text-sm">50 وردة ملكية</div>
+                                <div class="text-xs text-goldLight mt-0.5">390 ر.س</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Wrap / Vessel Style -->
+                    <div class="pt-6 border-t border-gold/15">
+                        <h3 class="font-heading text-lg font-semibold text-ivory flex items-center gap-2.5 mb-4">
+                            <span class="w-7 h-7 rounded-full bg-gold text-velvet text-xs font-bold flex items-center justify-center">2</span>
+                            اختر نوع التغليف أو الوعاء
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="wrap-style-options">
+                            <button type="button" data-wrap="تغليف مخملي فاخر" data-price="0"
+                                    class="wrap-btn active p-4 rounded-2xl border-2 border-gold bg-velvet text-right cursor-pointer transition-all">
+                                <div class="flex items-center justify-between">
+                                    <i class="fa-solid fa-scroll text-gold text-lg"></i>
+                                    <span class="text-xs text-goldLight font-semibold">مشمول</span>
+                                </div>
+                                <div class="font-heading font-semibold text-ivory text-sm mt-2">تغليف مخملي فاخر</div>
+                                <div class="text-[11px] text-blush/70 mt-0.5">ورق كوري مقاوم للماء وشرائط ساتان</div>
+                            </button>
+                            <button type="button" data-wrap="فازة زجاجية كريستال" data-price="65"
+                                    class="wrap-btn p-4 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 text-right cursor-pointer transition-all">
+                                <div class="flex items-center justify-between">
+                                    <i class="fa-solid fa-wine-glass text-gold text-lg"></i>
+                                    <span class="text-xs text-goldLight font-semibold">+ 65 ر.س</span>
+                                </div>
+                                <div class="font-heading font-semibold text-ivory text-sm mt-2">فازة زجاجية</div>
+                                <div class="text-[11px] text-blush/70 mt-0.5">زجاج شفاف سميك يحافظ على نضارة الورد</div>
+                            </button>
+                            <button type="button" data-wrap="بوكس أكريليك شفاف" data-price="85"
+                                    class="wrap-btn p-4 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 text-right cursor-pointer transition-all">
+                                <div class="flex items-center justify-between">
+                                    <i class="fa-solid fa-cube text-gold text-lg"></i>
+                                    <span class="text-xs text-goldLight font-semibold">+ 85 ر.س</span>
+                                </div>
+                                <div class="font-heading font-semibold text-ivory text-sm mt-2">بوكس أكريليك</div>
+                                <div class="text-[11px] text-blush/70 mt-0.5">تصميم عصري فاخر للمناسبات والهدايا</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Luxury Add-ons -->
+                    <div class="pt-6 border-t border-gold/15">
+                        <h3 class="font-heading text-lg font-semibold text-ivory flex items-center gap-2.5 mb-4">
+                            <span class="w-7 h-7 rounded-full bg-gold text-velvet text-xs font-bold flex items-center justify-center">3</span>
+                            إضافات تزيد هديتك فخامة (اختياري)
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="addon-options">
+                            <label class="addon-label flex items-start gap-3 p-3.5 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 cursor-pointer transition-all">
+                                <input type="checkbox" data-addon="شوكولاتة بلجيكية فاخرة" data-price="75" class="addon-checkbox mt-1 accent-[#C5A059] w-4 h-4">
+                                <div>
+                                    <div class="text-sm font-semibold text-ivory">شوكولاتة بلجيكية</div>
+                                    <div class="text-xs text-goldLight">+ 75 ر.س</div>
+                                </div>
+                            </label>
+                            <label class="addon-label flex items-start gap-3 p-3.5 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 cursor-pointer transition-all">
+                                <input type="checkbox" data-addon="تغريسة أكريليك ذهبية" data-price="30" class="addon-checkbox mt-1 accent-[#C5A059] w-4 h-4">
+                                <div>
+                                    <div class="text-sm font-semibold text-ivory">تغريسة عبارة ذهبية</div>
+                                    <div class="text-xs text-goldLight">+ 30 ر.س</div>
+                                </div>
+                            </label>
+                            <label class="addon-label flex items-start gap-3 p-3.5 rounded-2xl border border-gold/25 bg-velvet/50 hover:border-gold/60 cursor-pointer transition-all">
+                                <input type="checkbox" data-addon="عطر نيش فرنسي 50 مل" data-price="140" class="addon-checkbox mt-1 accent-[#C5A059] w-4 h-4">
+                                <div>
+                                    <div class="text-sm font-semibold text-ivory">عطر نيش فاخر</div>
+                                    <div class="text-xs text-goldLight">+ 140 ر.س</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Live Summary Preview Card (5 Columns) -->
+                <div class="lg:col-span-5 sticky top-28">
+                    <div class="rounded-3xl bg-gradient-to-b from-velvetLight to-velvet border border-gold/40 p-6 sm:p-7 shadow-2xl">
+                        <div class="relative h-64 rounded-2xl overflow-hidden mb-6 border border-gold/25">
+                            <img id="builder-preview-img" 
+                                 src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=800&q=85" 
+                                 alt="معاينة الباقة المخصصة"
+                                 onerror="this.src='https://placehold.co/600x400/2E1B21/C5A059?text=Custom+Bouquet'"
+                                 class="w-full h-full object-cover transition-all duration-500">
+                            <div class="absolute top-3 right-3 px-3 py-1 rounded-full bg-velvet/85 backdrop-blur-md border border-gold/40 text-xs text-goldLight font-medium">
+                                معاينة تصميمك الخاص
+                            </div>
+                        </div>
+
+                        <h4 class="font-royal text-2xl font-bold text-ivory mb-4">ملخص باقتك المصممة</h4>
+                        
+                        <ul class="space-y-3 text-sm text-blush/90 border-b border-gold/20 pb-5 mb-5">
+                            <li class="flex justify-between">
+                                <span class="text-blush/65">نوع ولون الورد:</span>
+                                <span id="summary-color" class="font-semibold text-ivory">جوري أحمر ملكي</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-blush/65">الكمية المختارة:</span>
+                                <span id="summary-stems" class="font-semibold text-ivory">15 وردة</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-blush/65">التغليف / الوعاء:</span>
+                                <span id="summary-wrap" class="font-semibold text-ivory">تغليف مخملي فاخر</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4">
+                                <span class="text-blush/65 shrink-0">الإضافات الفاخرة:</span>
+                                <span id="summary-addons" class="font-semibold text-goldLight text-left">كرت إهداء فاخر (مجاني)</span>
+                            </li>
+                        </ul>
+
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <span class="block text-xs text-blush/70">الإجمالي شامل الضريبة</span>
+                                <span class="text-[11px] text-goldLight">شامل كرت الإهداء المطبوع</span>
+                            </div>
+                            <div class="font-heading text-3xl font-bold text-goldLight">
+                                <span id="builder-total-price">145</span> <span class="text-base font-normal">ر.س</span>
+                            </div>
+                        </div>
+
+                        <button onclick="addCustomBouquetToCart()" 
+                                class="btn-shimmer w-full py-4 px-6 rounded-2xl bg-gradient-to-l from-gold to-goldLight text-velvet font-heading font-bold text-base shadow-gold-glow hover:scale-[1.01] transition-all flex items-center justify-center gap-2.5 cursor-pointer">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            <span>أضف باقتك المصممة إلى السلة</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. OCCASIONS & WEEKEND TABUK EXPRESS DELIVERY BANNER -->
+    <section id="occasions" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <!-- Weekend Free Delivery Luxury Promo Card -->
+        <div class="rounded-[32px] bg-gradient-to-l from-velvet via-velvetLight to-velvet p-8 sm:p-12 border border-gold/40 shadow-luxury relative overflow-hidden mb-20 reveal-up">
+            <div class="absolute -left-16 -bottom-16 w-72 h-72 rounded-full bg-gold/15 blur-3xl pointer-events-none"></div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                <div class="lg:col-span-8 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/20 text-goldLight text-xs font-bold border border-gold/35">
+                        <i class="fa-solid fa-truck-fast"></i> حصرياً لعملائنا في تبوك
+                    </div>
+                    <h2 class="font-royal text-3xl sm:text-4xl lg:text-5xl font-bold text-ivory leading-tight">
+                        توصيل مجاني يومي الجمعة والسبت لجميع أحياء تبوك!
+                    </h2>
+                    <p class="text-blush/85 text-sm sm:text-base max-w-2xl leading-relaxed">
+                        احتفل بعطلة نهاية الأسبوع مع من تحب دون القلق بشأن رسوم التوصيل. نوصل باقاتك بسيارات مبرّدة ومجهزة إلى العليا، المروج، السليمانية، المصيف، الورود وكافة أحياء تبوك.
+                    </p>
+                </div>
+                <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
+                    <a href="#collections" class="btn-shimmer px-7 py-4 rounded-2xl bg-gold text-velvet font-heading font-bold text-center text-sm hover:bg-goldLight transition-all shadow-gold-glow">
+                        اطلب الآن واستفد من العرض
+                    </a>
+                    <a href="https://instagram.com/rose.cloud2" target="_blank" rel="noopener noreferrer" 
+                       class="px-7 py-3.5 rounded-2xl bg-white/5 border border-gold/35 text-ivory hover:bg-white/10 font-heading font-medium text-center text-sm transition-all flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-instagram text-gold text-lg"></i>
+                        <span>تابع أحدث تنسيقاتنا @rose.cloud2</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Occasions Showcase Grid -->
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal-up">
+            <span class="text-xs font-bold tracking-[0.2em] text-goldDark uppercase">لكل مناسبة بصمة لا تُنسى</span>
+            <h2 class="font-royal text-3xl sm:text-4xl font-bold text-velvet mt-2">تنسيقات مخصصة لجميع مناسباتكم</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Occasion 1 -->
+            <div class="group relative h-80 rounded-3xl overflow-hidden shadow-luxury reveal-up cursor-pointer" onclick="filterByOccasion('events')">
+                <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=85" 
+                     alt="تنسيقات الزواج والخطوبة في تبوك"
+                     onerror="this.src='https://placehold.co/600x500/1F1216/C5A059?text=Weddings'"
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-velvet via-velvet/35 to-transparent"></div>
+                <div class="absolute bottom-6 inset-x-6">
+                    <span class="text-xs text-goldLight font-semibold">مسكات عرائس وكوش</span>
+                    <h3 class="font-royal text-2xl font-bold text-ivory mt-1">الزواج والملكة</h3>
+                    <p class="text-xs text-blush/80 mt-1">تصاميم ملكية تخلّد ليلة العمر بأرقى الورود البيضاء والذهبية</p>
+                </div>
+            </div>
+
+            <!-- Occasion 2 -->
+            <div class="group relative h-80 rounded-3xl overflow-hidden shadow-luxury reveal-up cursor-pointer" onclick="filterByOccasion('events')">
+                <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=85" 
+                     alt="باقات التخرج والنجاح"
+                     onerror="this.src='https://placehold.co/600x500/1F1216/C5A059?text=Graduation'"
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-velvet via-velvet/35 to-transparent"></div>
+                <div class="absolute bottom-6 inset-x-6">
+                    <span class="text-xs text-goldLight font-semibold">فرحة الإنجاز</span>
+                    <h3 class="font-royal text-2xl font-bold text-ivory mt-1">التخرج والترقيات</h3>
+                    <p class="text-xs text-blush/80 mt-1">باقات مبهجة مع وشاحات وعبارات تهنئة مخصصة باسم الخريج</p>
+                </div>
+            </div>
+
+            <!-- Occasion 3 -->
+            <div class="group relative h-80 rounded-3xl overflow-hidden shadow-luxury reveal-up cursor-pointer" onclick="filterByOccasion('boxes')">
+                <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=85" 
+                     alt="هدايا المواليد والمناسبات الخاصة"
+                     onerror="this.src='https://placehold.co/600x500/1F1216/C5A059?text=Luxury+Gifts'"
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-velvet via-velvet/35 to-transparent"></div>
+                <div class="absolute bottom-6 inset-x-6">
+                    <span class="text-xs text-goldLight font-semibold">لحظات دافئة</span>
+                    <h3 class="font-royal text-2xl font-bold text-ivory mt-1">المواليد وأعياد الميلاد</h3>
+                    <p class="text-xs text-blush/80 mt-1">بوكسات هدايا تجمع بين عبير الورد الطبيعي والشوكولاتة الفاخرة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CUSTOMER REVIEWS SECTION (4.8 ★ GOOGLE MAPS RATING) -->
+    <section id="reviews" class="py-20 bg-blushDark/70 border-y border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal-up">
+                <div>
+                    <span class="text-xs font-bold tracking-[0.2em] text-goldDark uppercase">ثقة عملائنا في تبوك</span>
+                    <h2 class="font-royal text-3xl sm:text-5xl font-bold text-velvet mt-2">ماذا يقول عملاء سحابة ورود؟</h2>
+                </div>
+                <div class="inline-flex items-center gap-4 px-5 py-3.5 rounded-2xl bg-white border border-gold/30 shadow-sm">
+                    <div class="text-3xl font-heading font-bold text-velvet">4.8</div>
+                    <div>
+                        <div class="flex items-center gap-1 text-gold text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <div class="text-xs text-charcoal/75 mt-0.5">بناءً على 224+ تقييم في Google Maps</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white p-7 rounded-3xl border border-gold/20 shadow-sm reveal-up">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-1 text-gold text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-charcoal/50">من آراء عملائنا</span>
+                    </div>
+                    <p class="text-charcoal/90 text-sm leading-relaxed mb-6">
+                        "من أرقى محلات الورد في تبوك بلا منازع! الورد طبيعي وفريش وريحته تفتح النفس، والتغليف المخملي فخم جداً يواجه لأي مناسبة. تعاملهم راقي وسريع."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-blushDark">
+                        <div class="w-10 h-10 rounded-full bg-velvet text-goldLight font-bold flex items-center justify-center text-sm">س</div>
+                        <div>
+                            <div class="text-sm font-bold text-velvet">سارة</div>
+                            <div class="text-xs text-charcoal/60">حي العليا، تبوك</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-7 rounded-3xl border border-gold/20 shadow-sm reveal-up">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-1 text-gold text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-charcoal/50">من آراء عملائنا</span>
+                    </div>
+                    <p class="text-charcoal/90 text-sm leading-relaxed mb-6">
+                        "طلبت فازة ورد مع شوكولاتة بلجيكية ووصلتني لحي المروج في الوقت المحدد وبأجمل مما توقعت. فعلاً اسم على مسمى سحابة ورود في الذوق والترتيب."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-blushDark">
+                        <div class="w-10 h-10 rounded-full bg-velvet text-goldLight font-bold flex items-center justify-center text-sm">ع</div>
+                        <div>
+                            <div class="text-sm font-bold text-velvet">عبدالعزيز</div>
+                            <div class="text-xs text-charcoal/60">حي المروج، تبوك</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-7 rounded-3xl border border-gold/20 shadow-sm reveal-up">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-1 text-gold text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-charcoal/50">من آراء عملائنا</span>
+                    </div>
+                    <p class="text-charcoal/90 text-sm leading-relaxed mb-6">
+                        "أفضل خيار للهدايا المستعجلة والراقية في تبوك. عندهم ذوق عالي في تنسيق الألوان وطباعة كروت الإهداء بشكل أنيق جداً. أنصح فيه وبقوة."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-blushDark">
+                        <div class="w-10 h-10 rounded-full bg-velvet text-goldLight font-bold flex items-center justify-center text-sm">ن</div>
+                        <div>
+                            <div class="text-sm font-bold text-velvet">نورة</div>
+                            <div class="text-xs text-charcoal/60">حي السليمانية، تبوك</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. LUXURY FOOTER WITH STORE LOCATION & DIRECT CONTACTS -->
+    <footer id="footer" class="bg-velvet text-blush pt-20 pb-10 border-t border-gold/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-gold/20">
+                
+                <!-- Brand About -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center text-gold">
+                            <i class="fa-solid fa-spa text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="block font-royal text-2xl font-bold text-ivory">سحابة ورود للهدايا</span>
+                            <span class="block text-[10px] tracking-[0.2em] text-goldLight">ROSE CLOUD GIFTS SHOP</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-blush/75 leading-relaxed">
+                        وجهتكم الأولى في مدينة تبوك لتنسيق الزهور الطبيعية الفاخرة، الفازات الكريستالية، وبوكسات الهدايا المصممة بشغف لتعبّر عن أسمى مشاعركم.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://instagram.com/rose.cloud2" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                           class="w-10 h-10 rounded-full bg-white/5 border border-gold/30 hover:bg-gold hover:text-velvet flex items-center justify-center transition-all">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </a>
+                        <a href="https://wa.me/966503604442" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+                           class="w-10 h-10 rounded-full bg-white/5 border border-gold/30 hover:bg-gold hover:text-velvet flex items-center justify-center transition-all">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </a>
+                        <a href="tel:+966503604442" aria-label="Call"
+                           class="w-10 h-10 rounded-full bg-white/5 border border-gold/30 hover:bg-gold hover:text-velvet flex items-center justify-center transition-all">
+                            <i class="fa-solid fa-phone text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h4 class="font-heading text-base font-bold text-ivory">روابط سريعة</h4>
+                    <ul class="space-y-2.5 text-sm text-blush/75">
+                        <li><a href="#collections" class="hover:text-gold transition-colors">باقات الجوري الفاخرة</a></li>
+                        <li><a href="#collections" class="hover:text-gold transition-colors">الفازات الزجاجية</a></li>
+                        <li><a href="#custom-builder" class="hover:text-gold transition-colors">صمّم باقتك الخاصة</a></li>
+                        <li><a href="#occasions" class="hover:text-gold transition-colors">تنسيقات الزواج والتخرج</a></li>
+                        <li><a href="#reviews" class="hover:text-gold transition-colors">آراء العملاء (4.8 ★)</a></li>
+                    </ul>
+                </div>
+
+                <!-- Store Location & Hours -->
+                <div class="lg:col-span-5 space-y-4">
+                    <h4 class="font-heading text-base font-bold text-ivory">زورونا في بوتيك سحابة ورود</h4>
+                    <div class="space-y-3 text-sm text-blush/80">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+                            <span>طريق الملك سعود، حي العليا، تبوك 47911، المملكة العربية السعودية</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-regular fa-clock text-gold"></i>
+                            <span>يومياً من الساعة 4:00 عصراً حتى 12:00 منتصف الليل</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-gold"></i>
+                            <a href="https://wa.me/966503604442" target="_blank" rel="noopener noreferrer" dir="ltr" class="hover:text-goldLight font-semibold">
+                                +966 50 360 4442
+                            </a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-brands fa-instagram text-gold"></i>
+                            <a href="https://instagram.com/rose.cloud2" target="_blank" rel="noopener noreferrer" dir="ltr" class="hover:text-goldLight">
+                                @rose.cloud2
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Direct Map CTA -->
+                    <div class="pt-2">
+                        <a href="https://www.google.com/maps/search/?api=1&query=سحابة+ورود+للهدايا+طريق+الملك+سعود+العليا+تبوك" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-velvetLight border border-gold/40 text-goldLight hover:bg-gold hover:text-velvet text-xs font-semibold transition-all">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>فتح الموقع في خرائط قوقل (Google Maps)</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blush/55">
+                <p>© 2026 سحابة ورود للهدايا (Rose Cloud Gifts Shop) — جميع الحقوق محفوظة.</p>
+                <p>تبوك • المملكة العربية السعودية</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- QUICK VIEW PRODUCT MODAL -->
+    <div id="quick-view-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-velvet/80 backdrop-blur-md">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-gold/30 relative animate-fade-in">
+            <button onclick="closeQuickView()" aria-label="إغلاق"
+                    class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-velvet/80 text-ivory hover:bg-gold hover:text-velvet flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="quick-view-content" class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- INTERACTIVE SHOPPING CART DRAWER ("سلة الهدايا") -->
+    <div id="cart-drawer-backdrop" onclick="toggleCart(false)" class="fixed inset-0 z-50 hidden bg-velvet/75 backdrop-blur-sm transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 left-0 z-50 h-full w-full max-w-md bg-blush shadow-2xl border-r border-gold/30 transform -translate-x-full transition-transform duration-300 flex flex-col">
+        
+        <!-- Drawer Header -->
+        <div class="p-6 bg-velvet text-ivory flex items-center justify-between border-b border-gold/30">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-bag-shopping text-gold text-xl"></i>
+                <div>
+                    <h3 class="font-royal text-2xl font-bold leading-none">سلة الهدايا</h3>
+                    <span class="text-[11px] text-goldLight">سحابة ورود — تبوك</span>
+                </div>
+            </div>
+            <button onclick="toggleCart(false)" aria-label="إغلاق السلة"
+                    class="w-9 h-9 rounded-full bg-white/10 hover:bg-gold hover:text-velvet flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Weekend Promo Strip inside Cart -->
+        <div class="px-5 py-2.5 bg-gold/15 border-b border-gold/25 flex items-center justify-between text-xs">
+            <span class="font-semibold text-velvet"><i class="fa-solid fa-gift text-goldDark ml-1"></i> عرض الجمعة والسبت مفعل:</span>
+            <span class="px-2 py-0.5 rounded-full bg-velvet text-goldLight font-bold">توصيل مجاني داخل تبوك</span>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- Dynamically populated -->
+        </div>
+
+        <!-- Cart Checkout Options (Tabuk Neighborhood + Gift Card Message + WhatsApp Order) -->
+        <div id="cart-footer" class="p-5 bg-white border-t border-gold/25 space-y-4">
+            <!-- Neighborhood Selector -->
+            <div>
+                <label for="tabuk-neighborhood" class="block text-xs font-bold text-velvet mb-1.5">
+                    <i class="fa-solid fa-location-dot text-goldDark ml-1"></i> اختر حي التوصيل في تبوك:
+                </label>
+                <select id="tabuk-neighborhood" onchange="renderCart()" 
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-blush border border-gold/30 text-sm text-velvet font-medium focus:outline-none focus:border-gold">
+                    <option value="العليا">حي العليا (توصيل سريع خلال 60 دقيقة)</option>
+                    <option value="المروج">حي المروج</option>
+                    <option value="السليمانية">حي السليمانية</option>
+                    <option value="المصيف">حي المصيف</option>
+                    <option value="الورود">حي الورود</option>
+                    <option value="الفيصلية">حي الفيصلية</option>
+                    <option value="استلام من البوتيك">استلام من الفرع (طريق الملك سعود)</option>
+                </select>
+            </div>
+
+            <!-- Custom Gift Card Message -->
+            <div>
+                <label for="gift-card-msg" class="block text-xs font-bold text-velvet mb-1.5">
+                    <i class="fa-solid fa-envelope-open-text text-goldDark ml-1"></i> عبارة كرت الإهداء (مجاني):
+                </label>
+                <textarea id="gift-card-msg" rows="2" placeholder="اكتب رسالتك هنا لنطبعها على كرت سحابة ورود الفاخر..."
+                          class="w-full px-3.5 py-2 rounded-xl bg-blush border border-gold/30 text-xs text-velvet placeholder:text-charcoal/45 focus:outline-none focus:border-gold resize-none"></textarea>
+            </div>
+
+            <!-- Price Summary -->
+            <div class="pt-2 border-t border-blushDark space-y-1.5 text-sm">
+                <div class="flex justify-between text-charcoal/75">
+                    <span>المجموع الفرعي:</span>
+                    <span id="cart-subtotal">0 ر.س</span>
+                </div>
+                <div class="flex justify-between text-charcoal/75">
+                    <span>رسوم التوصيل (تبوك):</span>
+                    <span class="text-emerald-700 font-semibold">مجاني (عرض نهاية الأسبوع)</span>
+                </div>
+                <div class="flex justify-between text-base font-bold text-velvet pt-1">
+                    <span>الإجمالي النهائي:</span>
+                    <span id="cart-total" class="text-lg text-goldDark">0 ر.س</span>
+                </div>
+            </div>
+
+            <!-- Instant WhatsApp Checkout Button -->
+            <button onclick="checkoutViaWhatsApp()" 
+                    class="btn-shimmer w-full py-3.5 px-5 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold text-sm shadow-lg transition-all flex items-center justify-center gap-2.5 cursor-pointer">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>إتمام الطلب عبر واتساب البوتيك</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- TOAST NOTIFICATION (Replaces alert() with Luxury Message Box) -->
+    <div id="luxury-toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-velvet text-ivory border border-gold/50 shadow-2xl">
+            <div class="w-8 h-8 rounded-full bg-gold/20 text-goldLight flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <div>
+                <div id="toast-title" class="text-sm font-bold text-ivory">تمت الإضافة للسلة</div>
+                <div id="toast-subtitle" class="text-xs text-goldLight">يمكنك إتمام الطلب أو إضافة كرت إهداء</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT APPLICATION LOGIC -->
+    <script>
+        // ==========================================
+        // 1. AUTHENTIC CURATED FLORAL CATALOG DATA
+        // ==========================================
+        const PRODUCTS = [
+            {
+                id: 'rc-101',
+                name: 'باقة سحابة المخمل الملكية',
+                category: 'bouquets',
+                categoryLabel: 'باقات الجوري الفاخرة',
+                price: 295,
+                badge: 'الأكثر مبيعاً',
+                image: 'https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=800&q=85',
+                description: '35 وردة جوري أحمر هولندي فاخر بتغليف مخملي أسود وحواف ذهبية مع كرت إهداء مطبوع.'
+            },
+            {
+                id: 'rc-102',
+                name: 'فازة لؤلؤة العليا الكريستالية',
+                category: 'vases',
+                categoryLabel: 'فازات زجاجية',
+                price: 360,
+                badge: 'تصميم حصري',
+                image: 'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=85',
+                description: 'تنسيق فني داخل فازة زجاجية فاخرة يجمع بين الجوري الأبيض والليليوم العطري وأغصان الأوكالبتوس.'
+            },
+            {
+                id: 'rc-103',
+                name: 'بوكس سحابة الشوكولاتة والورد',
+                category: 'boxes',
+                categoryLabel: 'بوكسات الهدايا والمناسبات',
+                price: 420,
+                badge: 'هدية متكاملة',
+                image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=85',
+                description: 'بوكس أكريليك فاخر مقسم يضم تشكيلة جوري وردي مع 24 قطعة شوكولاتة بلجيكية محشوة.'
+            },
+            {
+                id: 'rc-104',
+                name: 'باقة همس الباستيل الناعمة',
+                category: 'bouquets',
+                categoryLabel: 'باقات الجوري الفاخرة',
+                price: 225,
+                badge: 'جديد الموسم',
+                image: 'https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=85',
+                description: 'مزيج حالم من الجوري الوردي الفاتح والبيبي روز مع تغليف حريري ناعم يناسب كل المناسبات.'
+            },
+            {
+                id: 'rc-105',
+                name: 'فازة غروب تبوك الذهبية',
+                category: 'vases',
+                categoryLabel: 'فازات زجاجية',
+                price: 340,
+                badge: '',
+                image: 'https://images.unsplash.com/photo-1591886960571-74d43a9d4166?auto=format&fit=crop&w=800&q=85',
+                description: 'تنسيق دافئ بألوان الخوخ والشمبانيا والأبيض في فازة زجاجية عصرية تضفي فخامة على المجالس.'
+            },
+            {
+                id: 'rc-106',
+                name: 'ستاند تخرج المجد الفاخر',
+                category: 'events',
+                categoryLabel: 'تنسيقات التخرج والزواج',
+                price: 480,
+                badge: 'موسم التخرج',
+                image: 'https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=85',
+                description: 'تنسيق احتفالي كبير مع لوحة أكريليك ذهبية باسم الخريج/ة وتشكيلة من أفخر الورود الطبيعية.'
+            },
+            {
+                id: 'rc-107',
+                name: 'مسكة عروس سحابة البياض',
+                category: 'events',
+                categoryLabel: 'تنسيقات التخرج والزواج',
+                price: 550,
+                badge: 'تصميم ملكي',
+                image: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=85',
+                description: 'مسكة عروس فاخرة من التوليب الأبيض والجوري الهولندي مع شريط حريري طويل مطرز.'
+            },
+            {
+                id: 'rc-108',
+                name: 'باقة أناقة المساء الكلاسيكية',
+                category: 'bouquets',
+                categoryLabel: 'باقات الجوري الفاخرة',
+                price: 185,
+                badge: 'سعر مميز',
+                image: 'https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&q=85',
+                description: '20 وردة جوري منتقاة بعناية بتغليف أنيق مثالي للإهداء السريع والمفاجآت الجميلة.'
+            }
+        ];
+
+        // ==========================================
+        // 2. APPLICATION STATE & CART MANAGEMENT
+        // ==========================================
+        let cart = [];
+        let currentFilter = 'all';
+
+        // Custom Builder State
+        let builderState = {
+            color: 'جوري أحمر ملكي',
+            img: 'https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=800&q=85',
+            stems: '15 وردة',
+            stemPrice: 145,
+            wrap: 'تغليف مخملي فاخر',
+            wrapPrice: 0,
+            addons: []
+        };
+
+        // Render Catalog Grid
+        function renderProducts(filter = 'all') {
+            const grid = document.getElementById('products-grid');
+            if (!grid) return;
+
+            const filtered = filter === 'all' 
+                ? PRODUCTS 
+                : PRODUCTS.filter(p => p.category === filter);
+
+            grid.innerHTML = filtered.map(product => `
+                <article class="tilt-card group bg-white rounded-3xl overflow-hidden border border-gold/20 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="relative h-72 overflow-hidden bg-blushDark">
+                            <img src="${product.image}" 
+                                 alt="${product.name}"
+                                 onerror="this.src='https://placehold.co/600x700/FAF6F4/1F1216?text=Rose+Cloud'"
+                                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            
+                            ${product.badge ? `
+                                <span class="absolute top-3.5 right-3.5 px-3 py-1 rounded-full bg-velvet/90 backdrop-blur-md text-goldLight text-[11px] font-semibold border border-gold/35">
+                                    ${product.badge}
+                                </span>
+                            ` : ''}
+
+                            <button onclick="openQuickView('${product.id}')" aria-label="معاينة سريعة"
+                                    class="absolute bottom-3.5 left-3.5 w-10 h-10 rounded-full bg-white/90 hover:bg-velvet text-velvet hover:text-goldLight shadow-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 cursor-pointer">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+
+                        <div class="p-5">
+                            <span class="text-[11px] font-semibold text-goldDark">${product.categoryLabel}</span>
+                            <h3 class="font-royal text-xl font-bold text-velvet mt-1 group-hover:text-goldDark transition-colors">
+                                ${product.name}
+                            </h3>
+                            <p class="text-xs text-charcoal/70 mt-2 line-clamp-2 leading-relaxed">
+                                ${product.description}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-3 border-t border-blushDark flex items-center justify-between gap-2">
+                        <div>
+                            <span class="font-heading text-lg font-bold text-velvet">${product.price}</span>
+                            <span class="text-xs text-charcoal/70">ر.س</span>
+                        </div>
+                        <button onclick="addToCart('${product.id}')" 
+                                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-velvet hover:bg-gold text-goldLight hover:text-velvet text-xs font-bold transition-all duration-300 cursor-pointer">
+                            <i class="fa-solid fa-plus"></i>
+                            <span>أضف للسلة</span>
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+
+            initTiltCards();
+        }
+
+        // Category Filter Listeners
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-velvet', 'text-goldLight', 'shadow-md');
+                    b.classList.add('bg-white', 'text-charcoal', 'border', 'border-gold/25');
+                });
+                btn.classList.add('active', 'bg-velvet', 'text-goldLight', 'shadow-md');
+                btn.classList.remove('bg-white', 'text-charcoal', 'border', 'border-gold/25');
+                
+                currentFilter = btn.dataset.filter;
+                renderProducts(currentFilter);
+            });
+        });
+
+        function filterByOccasion(category) {
+            const targetBtn = document.querySelector(`.filter-btn[data-filter="${category}"]`);
+            if (targetBtn) targetBtn.click();
+            document.getElementById('collections').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ==========================================
+        // 3. CUSTOM BOUQUET BUILDER LOGIC
+        // ==========================================
+        function updateBuilderUI() {
+            const addonsTotal = builderState.addons.reduce((sum, item) => sum + item.price, 0);
+            const total = builderState.stemPrice + builderState.wrapPrice + addonsTotal;
+
+            document.getElementById('builder-rose-label').textContent = builderState.color;
+            document.getElementById('builder-preview-img').src = builderState.img;
+            document.getElementById('summary-color').textContent = builderState.color;
+            document.getElementById('summary-stems').textContent = builderState.stems;
+            document.getElementById('summary-wrap').textContent = builderState.wrap;
+            document.getElementById('summary-addons').textContent = builderState.addons.length > 0 
+                ? builderState.addons.map(a => a.name).join(' + ') 
+                : 'كرت إهداء فاخر (مجاني)';
+            document.getElementById('builder-total-price').textContent = total;
+        }
+
+        // Rose Color Buttons
+        document.querySelectorAll('.rose-color-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.rose-color-btn').forEach(b => {
+                    b.classList.remove('active', 'border-2', 'border-gold', 'bg-velvet');
+                    b.classList.add('border', 'border-gold/25', 'bg-velvet/50');
+                });
+                btn.classList.add('active', 'border-2', 'border-gold', 'bg-velvet');
+                btn.classList.remove('border', 'border-gold/25', 'bg-velvet/50');
+
+                builderState.color = btn.dataset.color;
+                builderState.img = btn.dataset.img;
+                updateBuilderUI();
+            });
+        });
+
+        // Stem Count Buttons
+        document.querySelectorAll('.stem-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.stem-btn').forEach(b => {
+                    b.classList.remove('active', 'border-2', 'border-gold', 'bg-velvet');
+                    b.classList.add('border', 'border-gold/25', 'bg-velvet/50');
+                });
+                btn.classList.add('active', 'border-2', 'border-gold', 'bg-velvet');
+                btn.classList.remove('border', 'border-gold/25', 'bg-velvet/50');
+
+                builderState.stems = btn.dataset.stems;
+                builderState.stemPrice = parseInt(btn.dataset.price, 10);
+                updateBuilderUI();
+            });
+        });
+
+        // Wrap Style Buttons
+        document.querySelectorAll('.wrap-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.wrap-btn').forEach(b => {
+                    b.classList.remove('active', 'border-2', 'border-gold', 'bg-velvet');
+                    b.classList.add('border', 'border-gold/25', 'bg-velvet/50');
+                });
+                btn.classList.add('active', 'border-2', 'border-gold', 'bg-velvet');
+                btn.classList.remove('border', 'border-gold/25', 'bg-velvet/50');
+
+                builderState.wrap = btn.dataset.wrap;
+                builderState.wrapPrice = parseInt(btn.dataset.price, 10);
+                updateBuilderUI();
+            });
+        });
+
+        // Add-on Checkboxes
+        document.querySelectorAll('.addon-checkbox').forEach(chk => {
+            chk.addEventListener('change', () => {
+                const selected = [];
+                document.querySelectorAll('.addon-checkbox:checked').forEach(c => {
+                    selected.push({
+                        name: c.dataset.addon,
+                        price: parseInt(c.dataset.price, 10)
+                    });
+                });
+                builderState.addons = selected;
+                updateBuilderUI();
+            });
+        });
+
+        function addCustomBouquetToCart() {
+            const addonsTotal = builderState.addons.reduce((sum, item) => sum + item.price, 0);
+            const total = builderState.stemPrice + builderState.wrapPrice + addonsTotal;
+            const addonsDesc = builderState.addons.length > 0 ? ` + ${builderState.addons.map(a => a.name).join('، ')}` : '';
+            
+            const customItem = {
+                id: 'custom-' + Date.now(),
+                name: `باقة مصممة (${builderState.color} - ${builderState.stems})`,
+                details: `${builderState.wrap}${addonsDesc}`,
+                price: total,
+                image: builderState.img,
+                qty: 1
+            };
+
+            cart.push(customItem);
+            renderCart();
+            showToast('تمت إضافة باقتك الخاصة للسلة', customItem.name);
+        }
+
+        // ==========================================
+        // 4. CART & WHATSAPP CHECKOUT LOGIC
+        // ==========================================
+        function addToCart(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    details: product.categoryLabel,
+                    price: product.price,
+                    image: product.image,
+                    qty: 1
+                });
+            }
+
+            renderCart();
+            showToast('تمت الإضافة إلى سلة الهدايا', product.name);
+        }
+
+        function quickAddHeroItem() {
+            addToCart('rc-101');
+            toggleCart(true);
+        }
+
+        function updateCartQty(index, delta) {
+            if (!cart[index]) return;
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            renderCart();
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const badge = document.getElementById('cart-badge');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const totalEl = document.getElementById('cart-total');
+
+            const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalCount;
+            subtotalEl.textContent = `${subtotal} ر.س`;
+            totalEl.textContent = `${subtotal} ر.س`;
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+                        <div class="w-16 h-16 rounded-full bg-gold/15 text-goldDark flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-spa text-2xl"></i>
+                        </div>
+                        <h4 class="font-royal text-2xl font-bold text-velvet">سلة الهدايا فارغة حالياً</h4>
+                        <p class="text-xs text-charcoal/70 mt-2 max-w-xs leading-relaxed">
+                            اختر من تشكيلاتنا الفاخرة أو صمّم باقتك الخاصة لإرسال أجمل المشاعر لمن تحب في تبوك.
+                        </p>
+                        <button onclick="toggleCart(false)" class="mt-6 px-6 py-2.5 rounded-full bg-velvet text-goldLight text-xs font-bold cursor-pointer">
+                            تصفح الباقات
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="flex gap-3.5 p-3.5 rounded-2xl bg-white border border-gold/20 shadow-sm">
+                    <img src="${item.image}" alt="${item.name}" 
+                         onerror="this.src='https://placehold.co/150x150/1F1216/C5A059?text=Rose'"
+                         class="w-20 h-20 rounded-xl object-cover shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="font-bold text-sm text-velvet truncate">${item.name}</h4>
+                        <p class="text-[11px] text-charcoal/65 truncate mt-0.5">${item.details}</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="font-heading font-bold text-sm text-goldDark">${item.price * item.qty} ر.س</span>
+                            <div class="flex items-center gap-2 bg-blush rounded-full px-2 py-1 border border-gold/25">
+                                <button onclick="updateCartQty(${idx}, -1)" class="w-6 h-6 rounded-full hover:bg-velvet hover:text-ivory text-xs flex items-center justify-center transition-colors cursor-pointer">-</button>
+                                <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+                                <button onclick="updateCartQty(${idx}, 1)" class="w-6 h-6 rounded-full hover:bg-velvet hover:text-ivory text-xs flex items-center justify-center transition-colors cursor-pointer">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleCart(open) {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-drawer-backdrop');
+            if (open) {
+                backdrop.classList.remove('hidden');
+                drawer.classList.remove('-translate-x-full');
+            } else {
+                backdrop.classList.add('hidden');
+                drawer.classList.add('-translate-x-full');
+            }
+        }
+
+        // Format Clean Arabic Order & Open Official WhatsApp (+966503604442)
+        function checkoutViaWhatsApp() {
+            if (cart.length === 0) {
+                showToast('السلة فارغة', 'يرجى إضافة باقة أو هدية أولاً لإتمام الطلب');
+                return;
+            }
+
+            const neighborhood = document.getElementById('tabuk-neighborhood').value;
+            const cardMsg = document.getElementById('gift-card-msg').value.trim();
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            let message = `السلام عليكم متجر *سحابة ورود للهدايا* 🌹\n`;
+            message += `أرغب بتأكيد الطلب التالي من الموقع الإلكتروني:\n\n`;
+            message += `📋 *تفاصيل الطلب:*\n`;
+
+            cart.forEach((item, i) => {
+                message += `${i + 1}. ${item.name} (العدد: ${item.qty}) — ${item.price * item.qty} ر.س\n`;
+                if (item.details && item.id.startsWith('custom-')) {
+                    message += `   ↳ المواصفات: ${item.details}\n`;
+                }
+            });
+
+            message += `\n📍 *التوصيل في تبوك:* حي ${neighborhood}\n`;
+            message += `🚚 *رسوم التوصيل:* مجاني (عرض نهاية الأسبوع)\n`;
+            if (cardMsg) {
+                message += `💌 *عبارة كرت الإهداء:* "${cardMsg}"\n`;
+            }
+            message += `\n💰 *الإجمالي النهائي:* ${subtotal} ر.س\n`;
+            message += `بانتظار تأكيدكم ورابط الدفع أو التحويل، شكراً لكم ✨`;
+
+            const encoded = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/966503604442?text=${encoded}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        // ==========================================
+        // 5. QUICK VIEW MODAL & TOAST HELPERS
+        // ==========================================
+        function openQuickView(productId) {
+            const p = PRODUCTS.find(item => item.id === productId);
+            if (!p) return;
+
+            const modal = document.getElementById('quick-view-modal');
+            const content = document.getElementById('quick-view-content');
+
+            content.innerHTML = `
+                <div class="h-72 md:h-full bg-blushDark">
+                    <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover">
+                </div>
+                <div class="p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-goldDark">${p.categoryLabel}</span>
+                        <h3 class="font-royal text-3xl font-bold text-velvet mt-1">${p.name}</h3>
+                        <div class="font-heading text-2xl font-bold text-goldDark mt-3">${p.price} ر.س</div>
+                        <p class="text-sm text-charcoal/80 leading-relaxed mt-4">${p.description}</p>
+                        <ul class="mt-5 space-y-2 text-xs text-charcoal/75 border-t border-blushDark pt-4">
+                            <li><i class="fa-solid fa-check text-goldDark ml-1.5"></i> ورد طبيعي طازج يُنسّق عند الطلب</li>
+                            <li><i class="fa-solid fa-check text-goldDark ml-1.5"></i> شامل كرت إهداء فاخر مجاناً</li>
+                            <li><i class="fa-solid fa-check text-goldDark ml-1.5"></i> توصيل مبرّد داخل تبوك</li>
+                        </ul>
+                    </div>
+                    <button onclick="addToCart('${p.id}'); closeQuickView();" 
+                            class="mt-6 w-full py-3.5 rounded-2xl bg-velvet hover:bg-gold text-goldLight hover:text-velvet font-heading font-bold text-sm transition-all cursor-pointer">
+                        أضف إلى سلة الهدايا
+                    </button>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quick-view-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        let toastTimer;
+        function showToast(title, subtitle) {
+            const toast = document.getElementById('luxury-toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-subtitle').textContent = subtitle;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3200);
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            menu.classList.toggle('hidden');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        }
+
+        // ==========================================
+        // 6. REMOTION-INSPIRED LIVE MOTION & 3D TILT
+        // ==========================================
+        function initScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal-up, .gold-hairline').forEach(el => observer.observe(el));
+        }
+
+        function initTiltCards() {
+            document.querySelectorAll('.tilt-card').forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const rotateX = ((y - centerY) / centerY) * -4;
+                    const rotateY = ((x - centerX) / centerX) * 4;
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+                });
+            });
+        }
+
+        // 60FPS Ambient Rose-Petal & Champagne Gold Bokeh Particle Canvas
+        function initHeroParticleCanvas() {
+            const canvas = document.getElementById('hero-particles-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let width, height, particles = [];
+
+            function resize() {
+                width = canvas.width = canvas.offsetWidth;
+                height = canvas.height = canvas.offsetHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            const particleCount = window.innerWidth < 768 ? 24 : 45;
+            for (let i = 0; i < particleCount; i++) {
+                const isPetal = i % 3 === 0;
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    size: isPetal ? (Math.random() * 6 + 4) : (Math.random() * 3.5 + 1.5),
+                    speedY: Math.random() * 0.45 + 0.15,
+                    speedX: (Math.random() - 0.5) * 0.4,
+                    angle: Math.random() * Math.PI * 2,
+                    spin: (Math.random() - 0.5) * 0.02,
+                    opacity: Math.random() * 0.5 + 0.2,
+                    isPetal
+                });
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+
+                particles.forEach(p => {
+                    p.y += p.speedY;
+                    p.x += p.speedX + Math.sin(p.angle) * 0.25;
+                    p.angle += p.spin;
+
+                    if (p.y > height + 15) {
+                        p.y = -15;
+                        p.x = Math.random() * width;
+                    }
+                    if (p.x > width + 15) p.x = -15;
+                    if (p.x < -15) p.x = width + 15;
+
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate(p.angle);
+                    ctx.globalAlpha = p.opacity;
+
+                    if (p.isPetal) {
+                        // Soft Velvet Rose Petal Silhouette
+                        ctx.fillStyle = '#C96A7B';
+                        ctx.beginPath();
+                        ctx.ellipse(0, 0, p.size, p.size * 0.6, 0, 0, Math.PI * 2);
+                        ctx.fill();
+                    } else {
+                        // Champagne Gold Light Bokeh
+                        const grad = ctx.createRadialGradient(0, 0, 0, 0, 0, p.size * 2);
+                        grad.addColorStop(0, 'rgba(223, 193, 131, 0.95)');
+                        grad.addColorStop(1, 'rgba(197, 160, 89, 0)');
+                        ctx.fillStyle = grad;
+                        ctx.beginPath();
+                        ctx.arc(0, 0, p.size * 2, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+
+                    ctx.restore();
+                });
+
+                requestAnimationFrame(animate);
+            }
+
+            animate();
+        }
+
+        // Initialize Everything Safely on Window Load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProducts('all');
+            renderCart();
+            updateBuilderUI();
+            initScrollAnimations();
+            initHeroParticleCanvas();
+        });
+    </script>
+</body>
+</html>
